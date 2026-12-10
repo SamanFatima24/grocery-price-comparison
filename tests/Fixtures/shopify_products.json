@@ -1,0 +1,188 @@
+{
+ "products": [
+  {
+   "id": 15703431151904,
+   "title": "HARPIC TOILET CLEANER POWER PLUS ORIGINAL 750 ML",
+   "handle": "harpic-toilet-cleaner-power-plus-original-750-ml-1",
+   "body_html": "",
+   "published_at": "2026-12-09T19:58:07+05:00",
+   "created_at": "2026-12-09T19:58:05+05:00",
+   "updated_at": "2026-12-09T21:28:07+05:00",
+   "vendor": "Al-Fatah",
+   "product_type": "",
+   "tags": [
+    "Barcode_3059941005671",
+    "Grocery Non Food",
+    "Harpic",
+    "Multi Purpose Cleaners",
+    "New Arrival",
+    "Non Food"
+   ],
+   "variants": [
+    {
+     "id": 68849188569376,
+     "title": "Default Title",
+     "option1": "Default Title",
+     "option2": null,
+     "option3": null,
+     "sku": "AFP-000066121",
+     "requires_shipping": true,
+     "taxable": false,
+     "featured_image": null,
+     "available": false,
+     "price": "695.00",
+     "grams": 0,
+     "compare_at_price": "695.00",
+     "position": 1,
+     "product_id": 15703431151904,
+     "created_at": "2026-12-09T19:58:05+05:00",
+     "updated_at": "2026-12-09T21:28:07+05:00"
+    }
+   ],
+   "images": [
+    {
+     "id": 56154657554720,
+     "created_at": "2026-12-09T19:57:30+05:00",
+     "position": 1,
+     "updated_at": "2026-12-09T19:57:31+05:00",
+     "product_id": 15703431151904,
+     "variant_ids": [],
+     "src": "https://cdn.shopify.com/s/files/1/0777/0954/1664/files/Product_5.png?v=1796828251",
+     "width": 1000,
+     "height": 1000
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "position": 1,
+     "values": [
+      "Default Title"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 15700876886304,
+   "title": "LAUNDARY BASKET SET 3 PC IR CYH-18",
+   "handle": "laundary-basket-set-3-pc-ir-cyh-18",
+   "body_html": "",
+   "published_at": "2026-12-09T12:04:48+05:00",
+   "created_at": "2026-12-09T12:04:48+05:00",
+   "updated_at": "2026-12-09T21:28:07+05:00",
+   "vendor": "Al-Fatah",
+   "product_type": "",
+   "tags": [
+    "Alfatah",
+    "Barcode_6900262610181",
+    "Household",
+    "Mops & Laundry",
+    "New Arrival"
+   ],
+   "variants": [
+    {
+     "id": 68838003310880,
+     "title": "Default Title",
+     "option1": "Default Title",
+     "option2": null,
+     "option3": null,
+     "sku": "AFP-000671565",
+     "requires_shipping": true,
+     "taxable": false,
+     "featured_image": null,
+     "available": false,
+     "price": "12900.00",
+     "grams": 0,
+     "compare_at_price": "12900.00",
+     "position": 1,
+     "product_id": 15700876886304,
+     "created_at": "2026-12-09T12:04:48+05:00",
+     "updated_at": "2026-12-09T21:28:07+05:00"
+    }
+   ],
+   "images": [
+    {
+     "id": 56133336301856,
+     "created_at": "2026-12-09T11:58:32+05:00",
+     "position": 1,
+     "updated_at": "2026-12-09T11:58:33+05:00",
+     "product_id": 15700876886304,
+     "variant_ids": [],
+     "src": "https://cdn.shopify.com/s/files/1/0777/0954/1664/files/6900262610181.jpg?v=1796799513",
+     "width": 1000,
+     "height": 1000
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "position": 1,
+     "values": [
+      "Default Title"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 15700876624160,
+   "title": "LAUNDARY BASKET SET 3 PC IR CYH-17",
+   "handle": "laundary-basket-set-3-pc-ir-cyh-17",
+   "body_html": "",
+   "published_at": "2026-12-09T12:04:46+05:00",
+   "created_at": "2026-12-09T12:04:46+05:00",
+   "updated_at": "2026-12-09T21:28:07+05:00",
+   "vendor": "Al-Fatah",
+   "product_type": "",
+   "tags": [
+    "Alfatah",
+    "Barcode_6900262610174",
+    "Household",
+    "Mops & Laundry",
+    "New Arrival"
+   ],
+   "variants": [
+    {
+     "id": 68838002884896,
+     "title": "Default Title",
+     "option1": "Default Title",
+     "option2": null,
+     "option3": null,
+     "sku": "AFP-000671564",
+     "requires_shipping": true,
+     "taxable": false,
+     "featured_image": null,
+     "available": false,
+     "price": "12900.00",
+     "grams": 0,
+     "compare_at_price": "12900.00",
+     "position": 1,
+     "product_id": 15700876624160,
+     "created_at": "2026-12-09T12:04:46+05:00",
+     "updated_at": "2026-12-09T21:28:07+05:00"
+    }
+   ],
+   "images": [
+    {
+     "id": 56133336432928,
+     "created_at": "2026-12-09T11:58:33+05:00",
+     "position": 1,
+     "updated_at": "2026-12-09T11:58:33+05:00",
+     "product_id": 15700876624160,
+     "variant_ids": [],
+     "src": "https://cdn.shopify.com/s/files/1/0777/0954/1664/files/6900262610174.jpg?v=1796799513",
+     "width": 1000,
+     "height": 1000
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "position": 1,
+     "values": [
+      "Default Title"
+     ]
+    }
+   ]
+  }
+ ]
+}
