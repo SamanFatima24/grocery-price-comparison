@@ -43,4 +43,15 @@ class ProductMatcherTest extends TestCase
 
         $this->assertNull($match);
     }
+
+    public function test_it_does_not_match_unrelated_products_from_same_brand(): void
+    {
+        $this->makeProduct('Guard Supreme Basmati Rice 5 KG');
+
+        $matcher = app(ProductMatcher::class);
+
+        $match = $matcher->findMatch('Guard Cooking Oil 5 KG');
+
+        $this->assertNull($match);
+    }
 }
