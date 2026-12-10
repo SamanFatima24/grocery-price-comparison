@@ -1,0 +1,45 @@
+:root {
+    --brand: #0f7b4f;
+    --brand-dark: #0a5c3a;
+    --brand-light: #e8f5ee;
+}
+body { background: #f6f8f7; }
+.bg-brand { background: var(--brand) !important; }
+.text-brand { color: var(--brand) !important; }
+.btn-brand { background: var(--brand); border-color: var(--brand); color: #fff; }
+.btn-brand:hover, .btn-brand:focus { background: var(--brand-dark); border-color: var(--brand-dark); color: #fff; }
+.btn-outline-brand { border-color: var(--brand); color: var(--brand); }
+.btn-outline-brand:hover, .btn-check:checked + .btn-outline-brand { background: var(--brand); color: #fff; border-color: var(--brand); }
+a { color: var(--brand); }
+a:hover { color: var(--brand-dark); }
+
+.hero { background: linear-gradient(135deg, #0f7b4f 0%, #14a06a 60%, #36b37e 100%); }
+.hero-search .form-control { border: 0; }
+.stat-tile { background: rgba(255,255,255,.15); border-radius: .75rem; padding: 1rem .5rem; }
+
+.category-tile { transition: transform .15s ease, box-shadow .15s ease; }
+.category-tile:hover { transform: translateY(-2px); box-shadow: 0 .5rem 1rem rgba(0,0,0,.08) !important; }
+
+.product-card { transition: box-shadow .15s ease; }
+.product-card:hover { box-shadow: 0 .5rem 1rem rgba(0,0,0,.1) !important; }
+.product-img { width: 100%; height: 170px; object-fit: contain; background: #fff; padding: .75rem; border-bottom: 1px solid #eef1ef; }
+.product-img-lg { width: 100%; height: 260px; object-fit: contain; background: #fff; padding: 1rem; border-radius: .375rem; }
+.img-fallback { display: flex; align-items: center; justify-content: center; color: #b6c7bd; font-size: 3rem; background: var(--brand-light); }
+.product-title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.6em; line-height: 1.3; }
+
+.summary-box { background: #fff; border: 1px solid #dee2e6; border-left-width: 4px; border-radius: .5rem; padding: .6rem 1rem; min-width: 10rem; }
+.summary-box.border-success { border-left-color: var(--bs-success) !important; }
+.lowest-row td:first-child { border-left: 4px solid var(--bs-success); }
+
+.mini-stat { background: var(--brand-light); border-radius: .5rem; padding: .5rem; }
+.admin-nav .nav-link { color: #495057; }
+.admin-nav .nav-link.active { background: var(--brand); }
+.list-card:hover { border-color: var(--brand); }
+.qty-form input { width: 4.5rem; }
+.scrape-log { max-height: 70vh; overflow: auto; white-space: pre-wrap; }
+
+@media print {
+    nav, footer, form button, .btn, .collapse { display: none !important; }
+    .qty-form input { border: 0; }
+    body { background: #fff; }
+}
